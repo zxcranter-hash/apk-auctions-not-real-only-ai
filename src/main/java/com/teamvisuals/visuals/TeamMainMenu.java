@@ -87,7 +87,16 @@ public class TeamMainMenu extends GuiScreen {
         }
         GlStateManager.popMatrix();
 
-        drawString(fontRenderer, "Team Visuals 4.7", 4, this.height - 12, 0xFFFFFF);
+        // Новая надпись обновления 5.0
+        String upd = "NEW UPD BY KRIFER";
+        int ux = this.width / 2 - fontRenderer.getStringWidth("\u00a7l" + upd) / 2;
+        for (int i = 0; i < upd.length(); i++) {
+            String letter = "\u00a7l" + upd.charAt(i);
+            fontRenderer.drawStringWithShadow(letter, ux, titleY + 8 * scale + 12, Settings.wave("accentColor", i * 0.3f));
+            ux += fontRenderer.getStringWidth(letter);
+        }
+
+        drawString(fontRenderer, "Team Visuals 5.0", 4, this.height - 12, 0xFFFFFF);
         String welcome = "Welcome " + mc.getSession().getUsername();
         drawString(fontRenderer, welcome, this.width - fontRenderer.getStringWidth(welcome) - 4, this.height - 12, 0xFFFFFF);
 

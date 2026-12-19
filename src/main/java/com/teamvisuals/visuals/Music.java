@@ -77,6 +77,18 @@ public class Music {
         return name.length() > 14 ? name.substring(0, 13) + "." : name;
     }
 
+    /** Секунды от начала играющей песни (с учётом скорости). */
+    public static double seconds() { return position; }
+
+    public static double duration() { return length; }
+
+    /** Имя играющего файла без .ogg (для файла слов рядом) или null, если играет пластинка. */
+    public static String currentBase() {
+        if (source == null || files.isEmpty()) return null;
+        String name = files.get(index()).getName();
+        return name.substring(0, name.length() - 4);
+    }
+
     public static boolean playing() { return record != null || source != null; }
 
     public static void stop() {

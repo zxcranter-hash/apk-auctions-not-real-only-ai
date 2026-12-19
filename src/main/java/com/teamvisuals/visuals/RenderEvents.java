@@ -77,7 +77,9 @@ public class RenderEvents {
             {"Target Meteors", "meteor"}, {"Target Marker", "marker"}, {"Enchant Color", "glint"}, {"Block Outline", "outline"},
             {"Crosshair", "crosshair"}, {"Item Position", "handCustom"}, {"Swing Anim", "swingAnim"}, {"Custom Sky", "sky"}, {"Sky Mix", "skyMix"},
             {"Custom Fog", "fog"}, {"FullBright", "fullBright"}, {"NoRender", "noRender"}, {"Target HUD", "targetHud"},
-            {"Potion HUD", "potions"}, {"Armor HUD", "armor"}, {"Hotbar", "hotbar"}, {"Scoreboard", "scoreboard"}, {"Take All", "takeAll"}
+            {"Potion HUD", "potions"}, {"Armor HUD", "armor"}, {"Hotbar", "hotbar"}, {"Scoreboard", "scoreboard"}, {"Take All", "takeAll"},
+            {"Halo", "halo"}, {"Orbiting Orbs", "orbs"}, {"Aura Ring", "auraRing"}, {"Head Item", "headItem"}, {"Tail", "tail"}, {"Back Item", "backItem"},
+            {"Two Hands", "twoHands"}, {"Hand Glow", "handGlow"}, {"Pets", "pets"}, {"Sky Particles", "skyParts"}, {"Crystals", "crystals"}, {"Lyrics", "lyrics"}, {"Optimization", "optimize"}
     };
 
     // Список включённых функций: длинные сверху, прижат вправо, цвета переливаются

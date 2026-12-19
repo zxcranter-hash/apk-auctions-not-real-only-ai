@@ -13,7 +13,7 @@ import java.util.Map;
 public class Settings {
     public static final String[] COLOR_NAMES = {"White", "Red", "Orange", "Yellow", "Green", "Turquoise", "Blue", "Purple", "Pink", "Black",
             "Lime", "Mint", "Sky", "Navy", "Indigo", "Violet", "Magenta", "Rose", "Coral", "Gold", "Brown", "Silver", "Gray", "Crimson", "Salmon", "Peach", "Lemon", "Emerald", "Teal", "Cyan", "Azure", "Lavender", "Plum", "Rainbow"};
-    private static final int[] COLORS = {0xFFFFFF, 0xFF3333, 0xFF8800, 0xFFFF00, 0x33FF33, 0x00FFCC, 0x0099FF, 0x8800FF, 0xFF3399, 0x000000,
+    public static final int[] COLORS = {0xFFFFFF, 0xFF3333, 0xFF8800, 0xFFFF00, 0x33FF33, 0x00FFCC, 0x0099FF, 0x8800FF, 0xFF3399, 0x000000,
             0xAAFF00, 0x88FFC0, 0x66CCFF, 0x1A2A88, 0x5544DD, 0xBB66FF, 0xFF00FF, 0xFF6688, 0xFF7755, 0xFFC400, 0x8B5A2B, 0xC0C0C8, 0x707078,
             0xDC143C, 0xFA8072, 0xFFCBA4, 0xFFF44F, 0x10B981, 0x008080, 0x00FFFF, 0x3388FF, 0xB9A6FF, 0x8E4585};
 
@@ -68,8 +68,8 @@ public class Settings {
         VALUES.put("donateMode", 0);
         VALUES.put("theme", 0);
         VALUES.put("menuAlpha", 90);
-        VALUES.put("blur", 0);
-        VALUES.put("glass", 0);
+        VALUES.put("blur", 1);
+        VALUES.put("glass", 1);
         VALUES.put("tiltX", 0);
         VALUES.put("tiltY", 0);
         VALUES.put("tiltZ", 0);
@@ -202,6 +202,22 @@ public class Settings {
         VALUES.put("origFps", 120);
         VALUES.put("origVsync", 0);
         VALUES.put("origVbo", 1);
+        VALUES.put("lgSheen", 1);
+        VALUES.put("lgBorder", 1);
+        VALUES.put("handGlow", 0);
+        VALUES.put("glowColor", 5);
+        VALUES.put("glowWidth", 3);
+        VALUES.put("glowFill", 3);
+        VALUES.put("crystals", 0);
+        VALUES.put("crystalColor", 5);
+        VALUES.put("crystalCount", 14);
+        VALUES.put("crystalSize", 10);
+        VALUES.put("crystalRadius", 12);
+        VALUES.put("lyrics", 0);
+        VALUES.put("lyricAnim", 0);
+        VALUES.put("lyricColor", 0);
+        VALUES.put("lyricSize", 12);
+        VALUES.put("lyricLines", 2);
         VALUES.put("takeAll", 0);
         VALUES.put("armor", 0);
         VALUES.put("hudScale", 100);

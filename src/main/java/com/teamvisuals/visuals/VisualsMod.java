@@ -5,7 +5,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 
-@Mod(modid = "visuals", name = "Team Visuals", version = "4.7", acceptedMinecraftVersions = "[1.12.2]", clientSideOnly = true)
+@Mod(modid = "visuals", name = "Team Visuals", version = "5.0", acceptedMinecraftVersions = "[1.12.2]", clientSideOnly = true)
 public class VisualsMod {
 
     @Mod.EventHandler
@@ -42,6 +42,8 @@ public class VisualsMod {
         MinecraftForge.EVENT_BUS.register(new SkyParticles());
         MinecraftForge.EVENT_BUS.register(new Configs());
         MinecraftForge.EVENT_BUS.register(new Optimization());
+        MinecraftForge.EVENT_BUS.register(new Crystals());
+        MinecraftForge.EVENT_BUS.register(new Lyrics());
         MinecraftForge.EVENT_BUS.register(new Music());
         Music.folder(); // создаём папку для своих песен
     }

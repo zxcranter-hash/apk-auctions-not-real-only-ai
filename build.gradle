@@ -10,7 +10,7 @@ buildscript {
 apply plugin: 'net.minecraftforge.gradle'
 apply plugin: 'java'
 
-version = '4.7'
+version = '5.0'
 group = 'com.teamvisuals'
 archivesBaseName = 'teamvisuals'
 

@@ -74,6 +74,20 @@ public class Configs {
         }
     }
 
+    public static java.util.List<String> names() {
+        TreeSet<String> names = new TreeSet<>();
+        File[] files = dir().listFiles();
+        if (files != null) for (File x : files) if (x.getName().endsWith(".cfg")) names.add(x.getName().substring(0, x.getName().length() - 4));
+        return new java.util.ArrayList<>(names);
+    }
+
+    public static boolean delete(String name) {
+        File f = new File(dir(), clean(name) + ".cfg");
+        return f.exists() && f.delete();
+    }
+
+    public static String cleanName(String name) { return clean(name); }
+
     public static boolean save(String name) {
         try (Writer w = new OutputStreamWriter(new FileOutputStream(new File(dir(), name + ".cfg")), "UTF-8")) {
             w.write("# TeamClient config\n");
