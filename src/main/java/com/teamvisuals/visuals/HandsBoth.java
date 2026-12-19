@@ -86,7 +86,7 @@ public class HandsBoth {
             // цвет рисунка берётся из константы смешивания, потому что рука сама сбрасывает цвет в белый
             float fill = Settings.get("glowFill") * 0.05f;
             GL14.glBlendColor(r * fill, g * fill, b * fill, 1.0f);
-            GlStateManager.blendFunc(GL14.GL_CONSTANT_COLOR, GL11.GL_ONE);
+            GlStateManager.blendFunc(0x8001, GL11.GL_ONE);
             if (right) renderPlayer.renderRightArm(player); else renderPlayer.renderLeftArm(player);
             GL14.glBlendColor(r * pulse, g * pulse, b * pulse, 1.0f);
             GL11.glPolygonMode(GL11.GL_FRONT_AND_BACK, GL11.GL_LINE);
